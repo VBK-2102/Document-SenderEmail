@@ -13,7 +13,7 @@ Contracts
 cd contracts
 npm install
 # Run local chain:
-npx hardhat node
+npx hardhat node  #continuously
 # in another terminal:
 npx hardhat compile
 npx hardhat run scripts/deploy.js --network localhost
@@ -34,6 +34,7 @@ npm install
 npm run dev
 # verify: http://localhost:5000/api/health
 
+ Set-Location -Path "C:\Users\Admin\Desktop\Blockchain22\docnn2\server"; node src/index.js
 
 Client
 
