@@ -18,7 +18,7 @@ npx hardhat node
 npx hardhat compile
 npx hardhat run scripts/deploy.js --network localhost
 # Copy the printed contract address
-
+docnn2\contracts"; npx hardhat run scripts/deploy.js --network localhost; npx hardhat run scripts/store-doc.js --network localhost
 
 Server
 
